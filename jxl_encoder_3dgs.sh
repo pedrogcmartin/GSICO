@@ -7,12 +7,13 @@ QP=$4
 E=$5
 
 QP_geom=100
+E_geom=11
 
 # ENCODER
 
-cjxl ./output/$DATASET/$SCENE/compression/$EXPERIMENT/_xyz_0.png -q $QP_geom --allow_expert_options -e $E --disable_perceptual_optimizations ./output/$DATASET/$SCENE/compression/$EXPERIMENT/bitstream/_xyz_0.jxl
-cjxl ./output/$DATASET/$SCENE/compression/$EXPERIMENT/_xyz_1.png -q $QP_geom --allow_expert_options -e $E --disable_perceptual_optimizations ./output/$DATASET/$SCENE/compression/$EXPERIMENT/bitstream/_xyz_1.jxl
-cjxl ./output/$DATASET/$SCENE/compression/$EXPERIMENT/_xyz_2.png -q $QP_geom --allow_expert_options -e $E --disable_perceptual_optimizations ./output/$DATASET/$SCENE/compression/$EXPERIMENT/bitstream/_xyz_2.jxl
+cjxl ./output/$DATASET/$SCENE/compression/$EXPERIMENT/_xyz_0.png -q $QP_geom --allow_expert_options -e $E_geom --disable_perceptual_optimizations ./output/$DATASET/$SCENE/compression/$EXPERIMENT/bitstream/_xyz_0.jxl
+cjxl ./output/$DATASET/$SCENE/compression/$EXPERIMENT/_xyz_1.png -q $QP_geom --allow_expert_options -e $E_geom --disable_perceptual_optimizations ./output/$DATASET/$SCENE/compression/$EXPERIMENT/bitstream/_xyz_1.jxl
+cjxl ./output/$DATASET/$SCENE/compression/$EXPERIMENT/_xyz_2.png -q $QP_geom --allow_expert_options -e $E_geom --disable_perceptual_optimizations ./output/$DATASET/$SCENE/compression/$EXPERIMENT/bitstream/_xyz_2.jxl
 
 cjxl ./output/$DATASET/$SCENE/compression/$EXPERIMENT/_features_dc.png -q $QP --allow_expert_options -e $E --disable_perceptual_optimizations ./output/$DATASET/$SCENE/compression/$EXPERIMENT/bitstream/_features_dc.jxl
 
@@ -32,13 +33,13 @@ cjxl ./output/$DATASET/$SCENE/compression/$EXPERIMENT/_features_rest_13.png -q $
 cjxl ./output/$DATASET/$SCENE/compression/$EXPERIMENT/_features_rest_14.png -q $QP --allow_expert_options -e $E --disable_perceptual_optimizations ./output/$DATASET/$SCENE/compression/$EXPERIMENT/bitstream/_features_rest_14.jxl
 cjxl ./output/$DATASET/$SCENE/compression/$EXPERIMENT/_features_rest_15.png -q $QP --allow_expert_options -e $E --disable_perceptual_optimizations ./output/$DATASET/$SCENE/compression/$EXPERIMENT/bitstream/_features_rest_15.jxl
 
-cjxl ./output/$DATASET/$SCENE/compression/$EXPERIMENT/_scaling_0.png -q $QP_geom --allow_expert_options -e $E --disable_perceptual_optimizations ./output/$DATASET/$SCENE/compression/$EXPERIMENT/bitstream/_scaling_0.jxl
-cjxl ./output/$DATASET/$SCENE/compression/$EXPERIMENT/_scaling_1.png -q $QP_geom --allow_expert_options -e $E --disable_perceptual_optimizations ./output/$DATASET/$SCENE/compression/$EXPERIMENT/bitstream/_scaling_1.jxl
-cjxl ./output/$DATASET/$SCENE/compression/$EXPERIMENT/_scaling_2.png -q $QP_geom --allow_expert_options -e $E --disable_perceptual_optimizations ./output/$DATASET/$SCENE/compression/$EXPERIMENT/bitstream/_scaling_2.jxl
+cjxl ./output/$DATASET/$SCENE/compression/$EXPERIMENT/_scaling_0.png -q $QP_geom --allow_expert_options -e $E_geom --disable_perceptual_optimizations ./output/$DATASET/$SCENE/compression/$EXPERIMENT/bitstream/_scaling_0.jxl
+cjxl ./output/$DATASET/$SCENE/compression/$EXPERIMENT/_scaling_1.png -q $QP_geom --allow_expert_options -e $E_geom --disable_perceptual_optimizations ./output/$DATASET/$SCENE/compression/$EXPERIMENT/bitstream/_scaling_1.jxl
+cjxl ./output/$DATASET/$SCENE/compression/$EXPERIMENT/_scaling_2.png -q $QP_geom --allow_expert_options -e $E_geom --disable_perceptual_optimizations ./output/$DATASET/$SCENE/compression/$EXPERIMENT/bitstream/_scaling_2.jxl
 
-cjxl ./output/$DATASET/$SCENE/compression/$EXPERIMENT/_rotation_0.png -q $QP_geom --allow_expert_options -e $E --disable_perceptual_optimizations ./output/$DATASET/$SCENE/compression/$EXPERIMENT/bitstream/_rotation_0.jxl
-cjxl ./output/$DATASET/$SCENE/compression/$EXPERIMENT/_rotation_1.png -q $QP_geom --allow_expert_options -e $E --disable_perceptual_optimizations ./output/$DATASET/$SCENE/compression/$EXPERIMENT/bitstream/_rotation_1.jxl
-cjxl ./output/$DATASET/$SCENE/compression/$EXPERIMENT/_rotation_2.png -q $QP_geom --allow_expert_options -e $E --disable_perceptual_optimizations ./output/$DATASET/$SCENE/compression/$EXPERIMENT/bitstream/_rotation_2.jxl
-cjxl ./output/$DATASET/$SCENE/compression/$EXPERIMENT/_rotation_3.png -q $QP_geom --allow_expert_options -e $E --disable_perceptual_optimizations ./output/$DATASET/$SCENE/compression/$EXPERIMENT/bitstream/_rotation_3.jxl
+cjxl ./output/$DATASET/$SCENE/compression/$EXPERIMENT/_rotation_0.png -q $QP_geom --allow_expert_options -e $E_geom --disable_perceptual_optimizations ./output/$DATASET/$SCENE/compression/$EXPERIMENT/bitstream/_rotation_0.jxl
+cjxl ./output/$DATASET/$SCENE/compression/$EXPERIMENT/_rotation_1.png -q $QP_geom --allow_expert_options -e $E_geom --disable_perceptual_optimizations ./output/$DATASET/$SCENE/compression/$EXPERIMENT/bitstream/_rotation_1.jxl
+cjxl ./output/$DATASET/$SCENE/compression/$EXPERIMENT/_rotation_2.png -q $QP_geom --allow_expert_options -e $E_geom --disable_perceptual_optimizations ./output/$DATASET/$SCENE/compression/$EXPERIMENT/bitstream/_rotation_2.jxl
+cjxl ./output/$DATASET/$SCENE/compression/$EXPERIMENT/_rotation_3.png -q $QP_geom --allow_expert_options -e $E_geom --disable_perceptual_optimizations ./output/$DATASET/$SCENE/compression/$EXPERIMENT/bitstream/_rotation_3.jxl
 
-cjxl ./output/$DATASET/$SCENE/compression/$EXPERIMENT/_opacity.png -q $QP_geom --allow_expert_options -e $E --disable_perceptual_optimizations ./output/$DATASET/$SCENE/compression/$EXPERIMENT/bitstream/_opacity.jxl
+cjxl ./output/$DATASET/$SCENE/compression/$EXPERIMENT/_opacity.png -q $QP_geom --allow_expert_options -e $E_geom --disable_perceptual_optimizations ./output/$DATASET/$SCENE/compression/$EXPERIMENT/bitstream/_opacity.jxl
